@@ -99,8 +99,7 @@ def obten_torneos(partidos: list[Partido]) -> set[str]:
     Devuelve:
     set[str]: Conjunto de torneos distintos.
     """
-    # TODO: Ejercicio 1
-    pass
+    return set(p.tournament for p in partidos)
 
 def busca_partido_con_mas_goles(partidos: list[Partido], torneo: str) -> Partido | None:
     """
@@ -114,8 +113,7 @@ def busca_partido_con_mas_goles(partidos: list[Partido], torneo: str) -> Partido
     Devuelve:
     Partido | None: Partido con más goles del torneo, o None si no hay partidos de ese torneo.
     """
-    # TODO: Ejercicio 2
-    pass
+    return max((p for p in partidos if p.tournament==torneo), key=lambda x: (x.home_score + x.away_score),default=None)
 
 def busca_ultimos_partidos_de_seleccion(partidos: list[Partido], seleccion: str) -> list[Partido]:
     """

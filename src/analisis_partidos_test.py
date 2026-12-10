@@ -228,8 +228,8 @@ def test_aplica_a_partidos_de_seleccion():
     print("\t OK")
     print()
 
-test_obten_torneos()
-#test_busca_partido_con_mas_goles()
+#test_obten_torneos()
+test_busca_partido_con_mas_goles()
 #test_busca_ultimos_partidos_de_seleccion()
 #test_calcula_goles_marcados()
 #test_calcula_goles_marcados_2()
